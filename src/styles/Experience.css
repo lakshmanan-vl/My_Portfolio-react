@@ -1,0 +1,157 @@
+.experience {
+  min-height: 100vh;
+  padding: 100px 8%;
+  background: #0f172a;
+  color: white;
+}
+
+.experience-header {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.section-tag {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 30px;
+  background: rgba(59,130,246,0.15);
+  color: #60a5fa;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.experience-header h1 {
+  font-size: 3.5rem;
+  margin-bottom: 15px;
+}
+
+.experience-header p {
+  color: #cbd5e1;
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+.experience-container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.experience-card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(20px);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  border-radius: 25px;
+
+  padding: 35px;
+
+  transition: 0.4s ease;
+}
+
+.experience-card:hover {
+  transform: translateY(-10px);
+
+  box-shadow:
+    0 20px 40px rgba(0,0,0,0.3),
+    0 0 20px rgba(59,130,246,0.15);
+}
+
+.experience-date {
+  display: inline-block;
+
+  padding: 8px 16px;
+
+  border-radius: 30px;
+
+  background: rgba(59,130,246,0.15);
+
+  color: #60a5fa;
+
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.experience-card h2 {
+  margin-top: 20px;
+  font-size: 2rem;
+}
+
+.experience-card h3 {
+  color: #60a5fa;
+  margin-top: 10px;
+}
+
+.location {
+  margin-top: 10px;
+  color: #cbd5e1;
+}
+
+.description {
+  margin-top: 20px;
+  color: #cbd5e1;
+  line-height: 1.8;
+}
+
+.responsibilities {
+  margin-top: 30px;
+}
+
+.responsibilities h4,
+.tech-stack h4 {
+  margin-bottom: 15px;
+  color: #60a5fa;
+}
+
+.responsibilities ul {
+  padding-left: 20px;
+}
+
+.responsibilities li {
+  margin-bottom: 10px;
+  color: #cbd5e1;
+}
+
+.tech-stack {
+  margin-top: 30px;
+}
+
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tech-tags span {
+  padding: 10px 18px;
+
+  border-radius: 30px;
+
+  background: rgba(59,130,246,0.15);
+
+  color: #60a5fa;
+
+  font-size: 14px;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+
+  .experience {
+    padding: 80px 20px;
+  }
+
+  .experience-header h1 {
+    font-size: 2.5rem;
+  }
+
+  .experience-card {
+    padding: 25px;
+  }
+
+  .experience-card h2 {
+    font-size: 1.5rem;
+  }
+}
