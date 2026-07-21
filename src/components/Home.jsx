@@ -8,9 +8,9 @@ function Home() {
           🚀 Available for Opportunities
         </span>
 
-        <h1>
-          Hi, I'm <span>Lakshmanan V</span>
-        </h1>
+      <h1>
+  <span>Lakshmanan V</span>
+</h1> 
 
         <h2>Python Full Stack Developer</h2>
 
@@ -23,11 +23,11 @@ function Home() {
         </p>
 
         <div className="hero-buttons">
-          <a href="#Contact" className="btn-primary">
+          <a href="#lakshmananv31-2004@gmail.com" className="btn-primary">
             Hire Me
           </a>
 
-          <a href="/resume.pdf" className="btn-secondary">
+          <a href="/public/Lakshmanan V Resume 2026.pdf" className="btn-secondary">
             Download Resume
           </a>
         </div>
@@ -37,7 +37,7 @@ function Home() {
 
       <div className="home-img">
         <img
-          src="/public/profileimage.png"
+          src="/src/assets/images/profile2.png"
           alt="Lakshmanan V"
         />
       </div>

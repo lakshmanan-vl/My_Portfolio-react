@@ -6,7 +6,7 @@ function About() {
 
       <div className="about-image">
         <img
-          src="/src/assets/images/pro1.jpg"
+          src="/src/assets/images/profile1.png"
           alt="Lakshmanan V"
         />
       </div>

@@ -31,6 +31,8 @@ function Skills() {
       "VS Code",
       "Postman",
       "Vite",
+      "Netlify",
+      "Render",
     ],
   };
 
@@ -38,6 +40,10 @@ function Skills() {
     <section id="Skills" className="skills-page">
 
       <div className="skills-banner">
+        <span className="section-tag">
+          My Skills
+        </span>
+
         <h1>Technical Skills</h1>
 
         <p>

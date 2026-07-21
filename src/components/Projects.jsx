@@ -7,11 +7,14 @@ function Projects() {
     <section id="Projects" className="projects">
 
       <div className="projects-header">
-        <h1>My Projects</h1>
+        <span className="section-tag">My Work</span>
+
+        <h1>Featured Projects</h1>
 
         <p>
-          Featured projects showcasing my skills in
-          React.js, JavaScript, Python and Django.
+          Explore some of my projects built using React.js,
+          JavaScript, Python, Django, MongoDB, and modern
+          web technologies.
         </p>
       </div>
 
@@ -20,10 +23,12 @@ function Projects() {
         {projectsData.map((project) => (
           <div className="project-card" key={project.id}>
 
-            <img
-              src={project.image}
-              alt={project.title}
-            />
+            <div className="project-image">
+              <img
+                src={project.image}
+                alt={project.title}
+              />
+            </div>
 
             <div className="project-content">
 
@@ -33,7 +38,9 @@ function Projects() {
 
               <div className="tech-stack">
                 {project.technologies.map((tech, index) => (
-                  <span key={index}>{tech}</span>
+                  <span key={index}>
+                    {tech}
+                  </span>
                 ))}
               </div>
 

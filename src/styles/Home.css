@@ -178,3 +178,21 @@
     flex-direction: column;
   }
 }
+.home-content h1 {
+  font-size: 5rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.home-content h1 span {
+  display: inline-block;
+  white-space: nowrap; /* Keeps Lakshmanan V together */
+  background: linear-gradient(
+    135deg,
+    #3b82f6,
+    #8b5cf6
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
