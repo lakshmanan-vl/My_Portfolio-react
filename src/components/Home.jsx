@@ -37,7 +37,7 @@ function Home() {
 
       <div className="home-img">
         <img
-          src="/src/assets/images/profile2.png"
+          src="/src/assets/images/leo 2.png"
           alt="Lakshmanan V"
         />
       </div>
