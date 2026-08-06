@@ -33,7 +33,7 @@ function Footer() {
           <a href="#Skills">Skills</a>
           <a href="#Projects">Projects</a>
           <a href="#Experience">Experience</a>
-          <a href="#Education">Education</a>
+          {/* <a href="#Education">Education</a> */}
           <a href="#Contact">Contact</a>
         </div>
 

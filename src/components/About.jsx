@@ -25,7 +25,7 @@ function About() {
           Hello! I'm <strong>Lakshmanan V</strong>, a passionate
           Python Full Stack Developer with expertise in building
           responsive and scalable web applications using React.js,
-          Python, Django, MongoDB, JavaScript, HTML, and CSS.
+          Python, Django, Node.js, Express.js, SQL,  MongoDB, JavaScript, HTML, and CSS.
         </p>
 
         <p>

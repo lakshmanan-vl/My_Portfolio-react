@@ -37,9 +37,9 @@ function Navbar() {
         </li>
       </ul>
 
-      <a href="/resume.pdf" className="resume-btn-nav">
+      {/* <a href="/resume.pdf" className="resume-btn-nav">
         Resume
-      </a>
+      </a> */}
 
     </nav>
   );

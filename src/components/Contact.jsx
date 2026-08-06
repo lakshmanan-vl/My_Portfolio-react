@@ -41,7 +41,7 @@ function Contact() {
             <FaPhone />
             <div>
               <h3>Phone</h3>
-              <p>+91 XXXXX XXXXX</p>
+              <p>+91 93441 52048</p>
             </div>
           </div>
 
