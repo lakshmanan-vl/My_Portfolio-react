@@ -1,16 +1,19 @@
 import "../styles/About.css";
+import profileImage from "../assets/images/pro3.png";
 
 function About() {
   return (
     <section id="About" className="about">
-
-      <div className="about-image">
+      
+      {/* Profile Image */}
+      <div className="hero-image">
         <img
-          src="/src/assets/images/pro3.png"
-          alt="Lakshmanan V"
+          src={profileImage}
+          alt="Lakshmanan V - Python Full Stack Developer"
         />
       </div>
 
+      {/* About Content */}
       <div className="about-content">
 
         <span className="section-tag">
@@ -25,7 +28,8 @@ function About() {
           Hello! I'm <strong>Lakshmanan V</strong>, a passionate
           Python Full Stack Developer with expertise in building
           responsive and scalable web applications using React.js,
-          Python, Django, Node.js, Express.js, SQL,  MongoDB, JavaScript, HTML, and CSS.
+          Python, Django, Node.js, Express.js, SQL, MongoDB,
+          JavaScript, HTML, and CSS.
         </p>
 
         <p>
@@ -35,10 +39,12 @@ function About() {
         </p>
 
         <p>
-          Currently focused on enhancing my skills in full stack
-          development and contributing to innovative projects.
+          Currently, I am focused on enhancing my full stack
+          development skills and contributing to innovative
+          software projects.
         </p>
 
+        {/* Personal Details */}
         <div className="about-details">
 
           <div className="detail-card">
@@ -63,15 +69,17 @@ function About() {
 
         </div>
 
+        {/* Resume Button */}
         <a
           href="/resume.pdf"
           className="about-btn"
+          target="_blank"
+          rel="noopener noreferrer"
         >
           Download Resume
         </a>
 
       </div>
-
     </section>
   );
 }
